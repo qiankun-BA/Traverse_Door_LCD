@@ -1,0 +1,19 @@
+1. Add general translation file  .qm from "home/rpi-qt/qt5.15/translation"
+
+
+https://www.youtube.com/watch?v=ttBjf4bMDXY to demo how to set the scrollbar.
+
+
+
+Multilanguage program:
+
+Open a terminal and redirect to the project folder.
+Input:
+“lupdate -pro IGLS2LCD.pro -ts chinese.ts” to create a .ts file.
+
+Launch linguist and load the created .ts file then select the correct language/country.
+After editing the .ts file. Go back to the terminal and input
+“lrelease chinese.ts:” to create the .qm file.
+
+BLE function follows the example of Heartrate server Example:
+https://stuff.mit.edu/afs/athena/software/texmaker_v5.0.2/qt57/doc/qtbluetooth/qtbluetooth-heartrate-server-example.html

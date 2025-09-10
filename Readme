@@ -1,0 +1,4 @@
+Code: Select all
+
+dtoverlay=disable-wifi
+in /boot/config.txt

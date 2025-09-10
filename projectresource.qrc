@@ -1,0 +1,87 @@
+<RCC>
+    <qresource prefix="/iconresource">
+        <file>resource/SpyBot.qss</file>
+        <file>resource/arrow-next.png</file>
+        <file>resource/arrow-prev.png</file>
+        <file>resource/query icon 80x80.png</file>
+        <file>resource/checked.png</file>
+        <file>resource/unchecked.png</file>
+        <file>resource/pvmovie.gif</file>
+        <file>resource/PV.png</file>
+        <file>resource/sample.mp4</file>
+        <file>resource/start.png</file>
+        <file>resource/start_running.png</file>
+        <file>resource/Change_Test.png</file>
+        <file>resource/Stop.png</file>
+        <file>resource/help-icon.png</file>
+        <file>resource/return-icon.png</file>
+        <file>resource/Pause icon.png</file>
+        <file>resource/fullsize_icon.png</file>
+        <file>resource/ATCinc.PNG</file>
+        <file>resource/data-export100x100.png</file>
+        <file>resource/Export database100x100.png</file>
+        <file>resource/Englishicon200x200.png</file>
+        <file>resource/Chinese200x200.png</file>
+        <file>resource/maintenance.jpg</file>
+        <file>resource/USB plug in.png</file>
+        <file>resource/USB unplug.png</file>
+        <file>resource/solonoidValveOnHorizon.png</file>
+        <file>resource/solonoidValveOnVertical.png</file>
+        <file>resource/Cancel.png</file>
+        <file>resource/EyeClose.png</file>
+        <file>resource/EyeOpen.png</file>
+        <file>resource/OK.png</file>
+        <file>resource/download.png</file>
+        <file>resource/france.png</file>
+        <file>resource/Spain200x200.png</file>
+        <file>resource/PVHeadPicture.PNG</file>
+        <file>resource/German200x200.png</file>
+        <file>resource/Save.png</file>
+        <file>resource/canceledit.png</file>
+        <file>resource/EditSetup.png</file>
+        <file>resource/blackstart-110.png</file>
+        <file>resource/DateTime200x200.jpg</file>
+        <file>resource/ToggleSwitchOFF.png</file>
+        <file>resource/ToggleSwitchON.png</file>
+        <file>resource/RefreshWIFI.png</file>
+        <file>resource/query icon black white.png</file>
+        <file>resource/Delet.png</file>
+        <file>resource/export-csv.png</file>
+        <file>resource/Export File.png</file>
+        <file>resource/zoomout150x150.png</file>
+        <file>resource/zero.png</file>
+        <file>resource/manual.png</file>
+        <file>resource/SoundVolume.png</file>
+        <file>resource/E2Pneumatic.JPG</file>
+        <file>resource/OKBlack.png</file>
+        <file>resource/autocycle.png</file>
+        <file>resource/Upload.png</file>
+        <file>resource/SaveFile.png</file>
+        <file>resource/testtype.png</file>
+        <file>resource/Change_Test_big.png</file>
+        <file>resource/CancelEditSetup.png</file>
+        <file>resource/close.png</file>
+        <file>resource/SearchWIFI.png</file>
+        <file>resource/wifi3.png</file>
+        <file>resource/wifi4.png</file>
+        <file>resource/wifi2.png</file>
+        <file>resource/Add recipe.png</file>
+        <file>resource/FirmwareUpgrade.png</file>
+        <file>resource/arrow-pre.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>resource/english.qm</file>
+        <file>resource/chinese.qm</file>
+        <file>resource/language/qt_zh_CN.qm</file>
+        <file>resource/language/qtbase_es.qm</file>
+        <file>resource/language/qtbase_fr.qm</file>
+        <file>resource/French.qm</file>
+        <file>resource/spainish.qm</file>
+        <file>resource/German.qm</file>
+        <file>resource/language/qtbase_de.qm</file>
+        <file>resource/sound/fail.mp3</file>
+        <file>resource/sound/success.mp3</file>
+        <file>resource/Manual.pdf</file>
+        <file>resource/sound/mouse-click.wav</file>
+    </qresource>
+</RCC>
